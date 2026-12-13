@@ -1,0 +1,76 @@
+# Rainbow one-subdivisions and decycling matchings
+
+[中文概要](README.zh-CN.md) · [Paper and proofs in Chinese](PAPER.md) · [Proof map](CLAIMS.md) · [Prior art](PRIORITY.md) · [Verification](verification/check.txt)
+
+**When does the prescribed-colour threshold of a one-subdivision drop below the four-thirds scale?** For three classes of cores a single finite test decides the question.
+
+Let $F$ be a fixed finite loopless multigraph. Replace every edge by a path of length two with its own new internal vertex to obtain $S(F)$. Test the following condition on $F$.
+
+> There is an independent set $K$ such that the edges remaining after deleting $K$ are the disjoint union of a forest and a matching.
+
+Each edge has its own index, even when the two ends agree with those of another edge. The two edge sets may share vertices. Write $C(F)$ for the test.
+
+For a graph $H$, [Wu and Yan, Definition 1.3 and Question 1.5](https://arxiv.org/pdf/2309.05606v1#page=2) ask for the smallest $N=g(H,k)$ such that every integer $n\ge N$ and every ordered vector of $k$ nonnegative integers summing to $\binom n2$ admit an edge-colouring of $K_n$ with those exact colour counts and no rainbow copy of $H$. Rainbow means that all the edges in one copy have distinct colours. Copies can be non-induced. If no starting order exists, the value is infinite.
+
+## Results
+
+For each of the following classes,
+
+$$
+ g(S(F),k)=o(k^{4/3})\quad\Longleftrightarrow\quad \neg C(F).
+$$
+
+* [Cores of vertex arboricity at most two](Rainbow/MatchOrders.lean#L53), using induced multigraph forests. This partition can be unrelated to $K$.
+* [All simple cores with a universal vertex](Rainbow/Classes.lean#L100).
+* [All simple cores on at most seven vertices](Rainbow/Classes.lean#L107).
+
+If $C(F)$ holds in this range, every valid starting order exceeds $k^{4/3}/L_F$ for sufficiently large $k$. If some nonempty set of $v$ vertices supports at least $2v$ edges, we obtain the [two-sided classification](Rainbow/MatchOrders.lean#L63)
+
+$$
+ g(S(F),k)=\Theta_F(k^{4/3})\quad\Longleftrightarrow\quad C(F).
+$$
+
+The upper constant on this branch is 12289. The [upper bound when the test fails](Rainbow/UpperTests.lean) is $131k(k/\ln k)^{1/3}$ for sufficiently large $k$, with no restriction on the core. Both upper bounds are inherited and rechecked here.
+
+The contribution on the forcing side is [resilient even to simultaneous damage](Rainbow/MatchOrders.lean#L16). For each fixed $j\ge0$ choose a positive integer $L$ depending on $F,j$. For every sufficiently large $k$, at $n=\lfloor k^{4/3}/L\rfloor$ there exist an integer $A\ge n$ and a realizable distribution of maximum entry at most $A$. Every realization still contains a rainbow $S(F)$ after forbidding up to $j$ vertices and $j$ colours and deleting up to $A$ undirected edges. See the exact [quantifiers](Rainbow/OrdersExtra.lean) and [survival predicate](Rainbow/Survive.lean).
+
+## Two sharp distinctions
+
+![The two graphs, their independent sets, their decycling matchings and their remaining forests](witnesses.svg)
+
+The illustration shows the cores. Crossings without dots are not vertices. Colours encode the deletion certificates.
+
+* **Six vertices.** Let $P_t$ be $t$ copies of $K_4$ sharing an edge and otherwise disjoint. After any independent set is deleted, at least $t$ further edge deletions are needed to leave a forest. A matching of exactly this size suffices. The left example $P_2$ is smallest among simple graphs distinguishing the test from a single extra edge. For every fixed $t\ge3$, the subdivision has order $\Theta_t(k^{4/3})$. For $P_2$ we assert the lower bound only. [Family](Rainbow/Petals.lean) · [Minimality](Rainbow/ManyEdges.lean) · [Five-vertex bound](Rainbow/Classes.lean#L114)
+* **Eight vertices.** Join two independent vertices to two disjoint triangles. The right example passes the test but admits no partition into two induced forests. If the two hubs are on different sides, some triangle puts two vertices with one hub. If the hubs are together, each triangle contributes a vertex to that side, giving a four-cycle. The [witness](Rainbow/BoundaryEight.lean#L149) and the [seven-vertex lemma](Rainbow/Classes.lean#L62) prove minimality. The threshold of this example is left open.
+
+## How one centre can certify many routes
+
+The [earlier forcing theorem](https://github.com/QingCaiA/rainbow-forest-subdivisions/tree/a60553a2f1ffa507e20d0d59b7fab01b29cf9623) could reserve one centre to close one edge. A second use of the same middle vertex would break injectivity.
+
+Fix two ends. A proper two-edge path through a centre is fragile if one can block every proper route by forbidding at most $h$ vertices and $h$ colours while keeping its two colours permitted. Its middle vertex may be forbidden. [At most $h+2h^2+2h^3$ centres are fragile](Rainbow/Reroute.lean#L79). First fix both colours, then just one, and finally neither. This count has a classical set-pair interpretation.
+
+[Sum over endpoint pairs](Rainbow/PruneRisk.lean#L27) and discard centres with too many endpoints of high conflict degree. At a surviving centre discard the few exceptional endpoints. [Embed a labelled forest](Rainbow/Shielded.lean#L283) avoiding every conflicting pair while keeping all vertex labels and edge colours jointly distinct. Each label is the colour from the reserved centre. Every pair of distinct branch vertices can now change middle vertex, subject to protecting its two labels. [Route a matching one edge at a time](Rainbow/MatchExtend.lean#L14), reserving all labels except the current two. Disjointness of the matching keeps those two colours available until their turn. The two-forest assumption is used only in the other branch of the [finite forcing proof](Rainbow/MatchForce.lean#L21).
+
+## Verification
+
+Use Lean 4.19.0 as pinned in [lean-toolchain](lean-toolchain), Git and Python 3.10 or newer. With Elan, in a fresh checkout run
+
+~~~sh
+lake exe cache get
+python verify.py
+python experiments.py --seven
+~~~
+
+If the nine pinned dependency checkouts have already been built, the checker can use their cache directly.
+
+~~~sh
+python verify.py --packages /path/to/pinned/packages --record
+~~~
+
+The [verifier](verify.py) checks dependency revisions and tracked-file status, builds the project in an empty temporary directory with one Lean thread and warnings as errors, prints named statements and their axioms, and checks the transitive axiom union for all declarations. [Replay](Replay.lean) resubmits all project declarations to the kernel on a base containing only the external imports. It rejects project axioms and unsafe or partial declarations. The trust boundary includes the pinned Lean toolchain and prebuilt external imports.
+
+The [recorded check](verification/check.txt) covers 104 modules and 425 public theorems and lemmas, including 65 in 15 added modules. There are 1,616 entries, four identical repeats and 1,612 distinct declarations. The axiom union consists of propext, Classical.choice and Quot.sound. The separate [finite experiments](verification/experiments.txt) supply no proof inputs. Omit --seven for a shorter run.
+
+This manuscript leaves the unrestricted matching test, the exact order on the negative branch and the full degeneracy-two problem open. No claim of priority or external peer review is made.
+
+QingCaiA · 13 December 2026 · With OpenAI Codex contributions to research, formalization, verification and writing. [MIT code](LICENSE) · [CC BY 4.0 paper and documentation, sources and credits](NOTICE.md)

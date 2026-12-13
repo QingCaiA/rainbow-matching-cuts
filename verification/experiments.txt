@@ -1,0 +1,15 @@
+n labelled one-edge matching new matching-without-split
+1 1 1 1 0 0
+2 2 2 2 0 0
+3 8 8 8 0 0
+4 64 64 64 0 0
+5 1024 1023 1023 0 0
+6 32768 32326 32596 270 0
+7 2097152 1956742 2048312 91570 0
+K4 copies 1 minimum, matching, split (1, True, True)
+K4 copies 2 minimum, matching, split (2, True, True)
+K4 copies 3 minimum, matching, split (3, True, True)
+K4 copies 4 minimum, matching, split (4, True, True)
+K4 copies 5 minimum, matching, split (5, True, True)
+two apices joined to two triangles (2, True, False)
+fragile witnesses, maximum in 9^6 lists at h=1: 3
