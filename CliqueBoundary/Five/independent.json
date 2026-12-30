@@ -1,0 +1,44 @@
+{
+  "K5_trials_pass": [
+    76,
+    0
+  ],
+  "missing_edges": 10,
+  "each_missing_trials_pass": [
+    [
+      70,
+      9
+    ]
+  ],
+  "routing_checks": 14,
+  "quotas": [
+    {
+      "exponent": 32768,
+      "log2_q": 10917,
+      "N_bits": 33926,
+      "probes": 3020,
+      "selected_intervals": 0,
+      "indices": [
+        null,
+        null
+      ],
+      "empty_t_window": true,
+      "tested_all_possible_t_ranges": true,
+      "table": "c82b26bbd37b571fecce496940f5f5af1aeb0841040f2e423f877fe969aa0ac2"
+    },
+    {
+      "exponent": 65536,
+      "log2_q": 21839,
+      "N_bits": 77616,
+      "probes": 8481,
+      "selected_intervals": 573,
+      "indices": [
+        3,
+        575
+      ],
+      "empty_t_window": false,
+      "tested_all_possible_t_ranges": true,
+      "table": "373be5eecc32b76bc8500249161fd77c9c8df1f0cdd1e6df8073cc5932b29ee8"
+    }
+  ]
+}

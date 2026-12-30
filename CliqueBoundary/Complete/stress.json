@@ -1,0 +1,7 @@
+{
+  "seed": 79306449,
+  "tests": 96,
+  "largest_n": 1000000000080800940,
+  "largest_k": 101,
+  "repeated_quotas": true
+}

@@ -1,0 +1,189 @@
+{
+  "compiler": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "modules": 104,
+  "physical": 1699,
+  "unique": 1696,
+  "kernel_theorems": 1276,
+  "named": 434,
+  "base": 3060,
+  "proofs": {
+    "Stairs.Full.exact": {
+      "size": 218,
+      "paths": {
+        "Stairs.linear": [
+          "Rainbow.Stairs.Full.exact",
+          "Rainbow.Stairs.linear"
+        ],
+        "Stairs.forced": [
+          "Rainbow.Stairs.Full.exact",
+          "Rainbow.Stairs.forced"
+        ],
+        "Stairs.realise": [
+          "Rainbow.Stairs.Full.exact",
+          "Rainbow.Stairs.linear",
+          "Rainbow.Stairs.upper",
+          "Rainbow.Stairs.realise"
+        ],
+        "Stairs.divide": [
+          "Rainbow.Stairs.Full.exact",
+          "Rainbow.Stairs.linear",
+          "Rainbow.Stairs.upper",
+          "Rainbow.Stairs.realise",
+          "Rainbow.Stairs.schedule",
+          "Rainbow.Stairs.divide"
+        ],
+        "Stairs.remove_total": [
+          "Rainbow.Stairs.Full.exact",
+          "Rainbow.Stairs.linear",
+          "Rainbow.Stairs.upper",
+          "Rainbow.Stairs.realise",
+          "Rainbow.Stairs.schedule",
+          "Rainbow.Stairs.divide",
+          "Rainbow.Stairs.remove_total"
+        ],
+        "Stairs.necessary": [
+          "Rainbow.Stairs.Full.exact",
+          "Rainbow.Stairs.linear",
+          "Rainbow.Stairs.upper",
+          "Rainbow.Stairs.necessary"
+        ],
+        "Stairs.controlled": [
+          "Rainbow.Stairs.Full.exact",
+          "Rainbow.Stairs.linear",
+          "Rainbow.Stairs.upper",
+          "Rainbow.Stairs.realise",
+          "Rainbow.Stairs.controlled"
+        ],
+        "Stairs.matrix_mass": [
+          "Rainbow.Stairs.Full.exact",
+          "Rainbow.Stairs.linear",
+          "Rainbow.Stairs.upper",
+          "Rainbow.Stairs.realise",
+          "Rainbow.Stairs.matrix_mass"
+        ],
+        "Stairs.schedule": [
+          "Rainbow.Stairs.Full.exact",
+          "Rainbow.Stairs.linear",
+          "Rainbow.Stairs.upper",
+          "Rainbow.Stairs.realise",
+          "Rainbow.Stairs.schedule"
+        ],
+        "Stairs.complete_obstruction": [
+          "Rainbow.Stairs.Full.exact",
+          "Rainbow.Stairs.complete_obstruction"
+        ],
+        "Stairs.rich_set": [
+          "Rainbow.Stairs.Full.exact",
+          "Rainbow.Stairs.forced",
+          "Rainbow.Stairs.rich_set"
+        ],
+        "Routes.extend_paths": [
+          "Rainbow.Stairs.Full.exact",
+          "Rainbow.Stairs.forced",
+          "Rainbow.Routes.extend_paths"
+        ]
+      }
+    },
+    "Fans.high_rows": {
+      "size": 204,
+      "paths": {
+        "Fans.cluster_rows": [
+          "Rainbow.Fans.high_rows",
+          "Rainbow.Fans.cluster_rows"
+        ],
+        "Fans.excludes_fixed": [
+          "Rainbow.Fans.high_rows",
+          "Rainbow.Fans.excludes_fixed"
+        ],
+        "Fans.star_join": [
+          "Rainbow.Fans.high_rows",
+          "Rainbow.Fans.excludes_fixed",
+          "Rainbow.Fans.star_join"
+        ],
+        "Fans.common_rich": [
+          "Rainbow.Fans.high_rows",
+          "Rainbow.Fans.common_rich"
+        ],
+        "Routes.weighted_tail": [
+          "Rainbow.Fans.high_rows",
+          "Rainbow.Routes.weighted_tail"
+        ],
+        "Routes.spoke_grove": [
+          "Rainbow.Fans.high_rows",
+          "Rainbow.Fans.excludes_fixed",
+          "Rainbow.Fans.star_join",
+          "Rainbow.Fans.close_one",
+          "Rainbow.Routes.spoke_grove"
+        ]
+      }
+    },
+    "Fans.rich_bill": {
+      "size": 211,
+      "paths": {
+        "Fans.size_bound": [
+          "Rainbow.Fans.rich_bill",
+          "Rainbow.Fans.exception_bill",
+          "Rainbow.Fans.size_bound"
+        ],
+        "Fans.weighted_mass": [
+          "Rainbow.Fans.rich_bill",
+          "Rainbow.Fans.exception_bill",
+          "Rainbow.Fans.weighted_mass"
+        ],
+        "Fans.open_limit": [
+          "Rainbow.Fans.rich_bill",
+          "Rainbow.Fans.exception_bill",
+          "Rainbow.Fans.size_bound",
+          "Rainbow.Fans.open_limit"
+        ],
+        "Fans.star_join": [
+          "Rainbow.Fans.rich_bill",
+          "Rainbow.Fans.excludes",
+          "Rainbow.Fans.star_join"
+        ],
+        "Fans.stuck_load": [
+          "Rainbow.Fans.rich_bill",
+          "Rainbow.Fans.exception_bill",
+          "Rainbow.Fans.weighted_mass",
+          "Rainbow.Fans.many_blocked",
+          "Rainbow.Fans.stuck_load"
+        ],
+        "Fans.max_degree": [
+          "Rainbow.Fans.rich_bill",
+          "Rainbow.Fans.exception_bill",
+          "Rainbow.Fans.max_degree"
+        ]
+      }
+    },
+    "Fans.transfer": {
+      "size": 320,
+      "paths": {
+        "Fans.upper": [
+          "Rainbow.Fans.transfer",
+          "Rainbow.Fans.upper"
+        ],
+        "Fans.one_table": [
+          "Rainbow.Fans.transfer",
+          "Rainbow.Fans.interval",
+          "Rainbow.Fans.one_table"
+        ],
+        "Fans.Estimate": [
+          "Rainbow.Fans.transfer",
+          "Rainbow.Fans.Estimate"
+        ],
+        "Diamond.probe_cost": [
+          "Rainbow.Fans.transfer",
+          "Rainbow.Fans.interval",
+          "Rainbow.Fans.one_table",
+          "Rainbow.Diamond.probe_cost"
+        ],
+        "Diamond.schedule": [
+          "Rainbow.Fans.transfer",
+          "Rainbow.Fans.interval",
+          "Rainbow.Fans.one_table",
+          "Rainbow.Diamond.schedule"
+        ]
+      }
+    }
+  }
+}

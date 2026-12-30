@@ -1,0 +1,53 @@
+{
+  "routes_by_r": {
+    "1": 14,
+    "2": 15,
+    "3": 14,
+    "4": 14,
+    "7": 14
+  },
+  "obstruction": {
+    "1": {
+      "trials": 76,
+      "passes": 0
+    },
+    "2": {
+      "trials": 216,
+      "passes": 0
+    },
+    "3": {
+      "trials": 624,
+      "passes": 0
+    }
+  },
+  "quotas": [
+    {
+      "exponent": 40960,
+      "log2_q": 13648,
+      "N_bits": 43188,
+      "probes": 3970,
+      "selected_intervals": 0,
+      "indices": [
+        null,
+        null
+      ],
+      "empty_t_window": true,
+      "tested_all_possible_t_ranges": true,
+      "table": "20a27f8b942220af957bfa8b879055ce160d39d189e89f5f0f143144a7c0d064"
+    },
+    {
+      "exponent": 73728,
+      "log2_q": 24570,
+      "N_bits": 86878,
+      "probes": 9431,
+      "selected_intervals": 425,
+      "indices": [
+        3,
+        427
+      ],
+      "empty_t_window": false,
+      "tested_all_possible_t_ranges": true,
+      "table": "81f20a7e883e8786b24b361c27a8d94844c4c09d6f9f222c06b72b01b32ba76a"
+    }
+  ]
+}

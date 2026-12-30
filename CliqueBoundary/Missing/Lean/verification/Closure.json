@@ -1,0 +1,249 @@
+{
+  "modules": 109,
+  "physical": 1798,
+  "distinct": 1796,
+  "theorem_declarations": 1362,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "external_modules": 3060,
+  "root": "Rainbow.Diamond.numbered",
+  "closure": 832,
+  "examples": {
+    "Rainbow.Diamond.finite_estimate": [
+      "Rainbow.Diamond.numbered",
+      "Rainbow.Diamond.exact_order",
+      "Rainbow.Diamond.finite_estimate"
+    ],
+    "Rainbow.Diamond.medium": [
+      "Rainbow.Diamond.numbered",
+      "Rainbow.Diamond.exact_order",
+      "Rainbow.Diamond.finite_estimate",
+      "Rainbow.Diamond.cluster",
+      "Rainbow.Diamond.medium"
+    ],
+    "Rainbow.Diamond.leaf_cycle": [
+      "Rainbow.Diamond.numbered",
+      "Rainbow.Diamond.exact_order",
+      "Rainbow.Diamond.finite_estimate",
+      "Rainbow.Diamond.cluster",
+      "Rainbow.Diamond.medium",
+      "Rainbow.Diamond.medium_pool",
+      "Rainbow.Diamond.route_switch",
+      "Rainbow.Diamond.from_columns",
+      "Rainbow.Diamond.leaf_cycle"
+    ],
+    "Rainbow.Diamond.band_bound": [
+      "Rainbow.Diamond.numbered",
+      "Rainbow.Diamond.exact_order",
+      "Rainbow.Diamond.finite_estimate",
+      "Rainbow.Diamond.HubData.combined",
+      "Rainbow.Diamond.all_bands",
+      "Rainbow.Diamond.band_bound"
+    ],
+    "Rainbow.Diamond.all_bands": [
+      "Rainbow.Diamond.numbered",
+      "Rainbow.Diamond.exact_order",
+      "Rainbow.Diamond.finite_estimate",
+      "Rainbow.Diamond.HubData.combined",
+      "Rainbow.Diamond.all_bands"
+    ],
+    "Rainbow.Diamond.double_diag": [
+      "Rainbow.Diamond.numbered",
+      "Rainbow.Diamond.exact_order",
+      "Rainbow.Diamond.finite_estimate",
+      "Rainbow.Diamond.HubData.combined",
+      "Rainbow.Diamond.all_bands",
+      "Rainbow.Diamond.band_bound",
+      "Rainbow.Diamond.band_half",
+      "Rainbow.Diamond.band_end",
+      "Rainbow.Diamond.double_diag"
+    ],
+    "Rainbow.Diamond.HubData.outside_mass": [
+      "Rainbow.Diamond.numbered",
+      "Rainbow.Diamond.exact_order",
+      "Rainbow.Diamond.finite_estimate",
+      "Rainbow.Diamond.HubData.combined",
+      "Rainbow.Diamond.HubData.outside_mass"
+    ],
+    "Rainbow.Diamond.HubData.two_arms": [
+      "Rainbow.Diamond.numbered",
+      "Rainbow.Diamond.exact_order",
+      "Rainbow.Diamond.finite_estimate",
+      "Rainbow.Diamond.HubData.combined",
+      "Rainbow.Diamond.HubData.outside_mass",
+      "Rainbow.Diamond.HubData.three_spokes",
+      "Rainbow.Diamond.HubData.two_arms"
+    ],
+    "Rainbow.Diamond.cluster": [
+      "Rainbow.Diamond.numbered",
+      "Rainbow.Diamond.exact_order",
+      "Rainbow.Diamond.finite_estimate",
+      "Rainbow.Diamond.cluster"
+    ],
+    "Rainbow.Diamond.high_clan": [
+      "Rainbow.Diamond.numbered",
+      "Rainbow.Diamond.exact_order",
+      "Rainbow.Diamond.finite_estimate",
+      "Rainbow.Diamond.cluster",
+      "Rainbow.Diamond.high_clan"
+    ],
+    "Rainbow.Diamond.reserve_high": [
+      "Rainbow.Diamond.numbered",
+      "Rainbow.Diamond.exact_order",
+      "Rainbow.Diamond.finite_estimate",
+      "Rainbow.Diamond.cluster",
+      "Rainbow.Diamond.high_clan",
+      "Rainbow.Diamond.reserve_high"
+    ],
+    "Rainbow.Diamond.concentrate": [
+      "Rainbow.Diamond.numbered",
+      "Rainbow.Diamond.exact_order",
+      "Rainbow.Diamond.finite_estimate",
+      "Rainbow.Diamond.cluster",
+      "Rainbow.Diamond.high_clan",
+      "Rainbow.Diamond.concentrate"
+    ],
+    "Rainbow.Diamond.block": [
+      "Rainbow.Diamond.numbered",
+      "Rainbow.Diamond.exact_order",
+      "Rainbow.Diamond.finite_estimate",
+      "Rainbow.Diamond.cluster",
+      "Rainbow.Diamond.high_clan",
+      "Rainbow.Diamond.concentrate",
+      "Rainbow.Diamond.mismatch",
+      "Rainbow.Diamond.block"
+    ],
+    "Rainbow.Diamond.near_join": [
+      "Rainbow.Diamond.numbered",
+      "Rainbow.Diamond.exact_order",
+      "Rainbow.Diamond.finite_estimate",
+      "Rainbow.Diamond.HubData.combined",
+      "Rainbow.Diamond.HubData.truncate",
+      "Rainbow.Diamond.HubData.top_mass",
+      "Rainbow.Diamond.opposite",
+      "Rainbow.Diamond.near_join"
+    ],
+    "Rainbow.Diamond.three_join": [
+      "Rainbow.Diamond.numbered",
+      "Rainbow.Diamond.exact_order",
+      "Rainbow.Diamond.finite_estimate",
+      "Rainbow.Diamond.cluster",
+      "Rainbow.Diamond.high_clan",
+      "Rainbow.Diamond.concentrate",
+      "Rainbow.Diamond.mismatch",
+      "Rainbow.Diamond.block",
+      "Rainbow.Diamond.three_join"
+    ],
+    "Rainbow.Diamond.pair_join": [
+      "Rainbow.Diamond.numbered",
+      "Rainbow.Diamond.exact_order",
+      "Rainbow.Diamond.finite_estimate",
+      "Rainbow.Diamond.HubData.combined",
+      "Rainbow.Diamond.HubData.truncate",
+      "Rainbow.Diamond.HubData.top_mass",
+      "Rainbow.Diamond.opposite",
+      "Rainbow.Diamond.near_join",
+      "Rainbow.Diamond.pair_join"
+    ],
+    "Rainbow.Diamond.Same.move": [
+      "Rainbow.Diamond.numbered",
+      "Rainbow.Diamond.exact_order",
+      "Rainbow.Diamond.finite_estimate",
+      "Rainbow.Diamond.HubData.combined",
+      "Rainbow.Diamond.Same.move"
+    ],
+    "Rainbow.Diamond.opposite": [
+      "Rainbow.Diamond.numbered",
+      "Rainbow.Diamond.exact_order",
+      "Rainbow.Diamond.finite_estimate",
+      "Rainbow.Diamond.HubData.combined",
+      "Rainbow.Diamond.HubData.truncate",
+      "Rainbow.Diamond.HubData.top_mass",
+      "Rainbow.Diamond.opposite"
+    ],
+    "Rainbow.Diamond.HubData.top_mass": [
+      "Rainbow.Diamond.numbered",
+      "Rainbow.Diamond.exact_order",
+      "Rainbow.Diamond.finite_estimate",
+      "Rainbow.Diamond.HubData.combined",
+      "Rainbow.Diamond.HubData.truncate",
+      "Rainbow.Diamond.HubData.top_mass"
+    ],
+    "Rainbow.Diamond.schedule": [
+      "Rainbow.Diamond.numbered",
+      "Rainbow.Diamond.exact_order",
+      "Rainbow.Diamond.transfer",
+      "Rainbow.Diamond.interval",
+      "Rainbow.Diamond.one_table",
+      "Rainbow.Diamond.schedule"
+    ],
+    "Rainbow.Diamond.choose_probe": [
+      "Rainbow.Diamond.numbered",
+      "Rainbow.Diamond.exact_order",
+      "Rainbow.Diamond.transfer",
+      "Rainbow.Diamond.interval",
+      "Rainbow.Diamond.one_table",
+      "Rainbow.Diamond.choose_probe"
+    ],
+    "Rainbow.Diamond.probe_cost": [
+      "Rainbow.Diamond.numbered",
+      "Rainbow.Diamond.exact_order",
+      "Rainbow.Diamond.transfer",
+      "Rainbow.Diamond.interval",
+      "Rainbow.Diamond.one_table",
+      "Rainbow.Diamond.probe_cost"
+    ],
+    "Rainbow.Diamond.transfer": [
+      "Rainbow.Diamond.numbered",
+      "Rainbow.Diamond.exact_order",
+      "Rainbow.Diamond.transfer"
+    ],
+    "Rainbow.Diamond.upper": [
+      "Rainbow.Diamond.numbered",
+      "Rainbow.Diamond.exact_order",
+      "Rainbow.Diamond.transfer",
+      "Rainbow.Diamond.upper"
+    ],
+    "Rainbow.Crown.log_upper": [
+      "Rainbow.Diamond.numbered",
+      "Rainbow.Diamond.exact_order",
+      "Rainbow.Diamond.transfer",
+      "Rainbow.Diamond.upper",
+      "Rainbow.Crown.five_upper",
+      "Rainbow.Crown.log_upper"
+    ],
+    "Rainbow.Routes.Port.obtain_pool": [
+      "Rainbow.Diamond.numbered",
+      "Rainbow.Diamond.exact_order",
+      "Rainbow.Diamond.finite_estimate",
+      "Rainbow.Diamond.cluster",
+      "Rainbow.Diamond.medium",
+      "Rainbow.Routes.Port.obtain_pool"
+    ],
+    "Rainbow.Graph.Universal": [
+      "Rainbow.Diamond.numbered",
+      "Rainbow.Graph.Universal"
+    ],
+    "Rainbow.Graph.Copy": [
+      "Rainbow.Diamond.numbered",
+      "Rainbow.Graph.Copy"
+    ],
+    "Rainbow.Matches": [
+      "Rainbow.Diamond.numbered",
+      "Rainbow.Matches"
+    ],
+    "Rainbow.any_budget": [
+      "Rainbow.Diamond.numbered",
+      "Rainbow.Diamond.exact_order",
+      "Rainbow.Diamond.transfer",
+      "Rainbow.Diamond.interval",
+      "Rainbow.Diamond.one_table",
+      "Rainbow.Diamond.schedule",
+      "Rainbow.Diamond.give",
+      "Rainbow.any_budget"
+    ]
+  }
+}

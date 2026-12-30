@@ -1,0 +1,34 @@
+{
+  "k": {
+    "bits": 40961,
+    "sha256_hex": "15e63b21d8d8d1513889b8e25f2c7f0deb744f51e3748cd3d2b3926cf1a835df"
+  },
+  "N": {
+    "bits": 43188,
+    "sha256_hex": "4a8502c434e0d4ce1015b0c4085c581878c04047f539ec01ab94876d3466b9d0"
+  },
+  "n": {
+    "bits": 43188,
+    "sha256_hex": "4a8502c434e0d4ce1015b0c4085c581878c04047f539ec01ab94876d3466b9d0"
+  },
+  "A": {
+    "bits": 45416,
+    "sha256_hex": "43fe8cb183fcd292bc4f9bba8bff07e20060afac172baaf8a056cc45cc14d863"
+  },
+  "b": {
+    "bits": 35252,
+    "sha256_hex": "efd1546789bca60387ec0545ab81d1eccd37310fe66a863bb9ed327cc4b1d181"
+  },
+  "a0": {
+    "bits": 27313,
+    "sha256_hex": "98ccbf170b1ca9ce1c235cd675da379407438ad63335f64f2e82f398e59c22d7"
+  },
+  "L": {
+    "bits": 11421,
+    "sha256_hex": "44c53b6f3ebbbb2b4c0c5ff5eab8f7ba7e42aa1d0bb5d1cbdcf4e5c1c917d2bf"
+  },
+  "ell": 43188,
+  "probes": 3970,
+  "table_sha256": "20a27f8b942220af957bfa8b879055ce160d39d189e89f5f0f143144a7c0d064",
+  "verified_total": true
+}

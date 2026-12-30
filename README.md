@@ -1,3 +1,17 @@
+## [A change of order between the one-subdivisions of K6 minus an edge and K6](CliqueBoundary/README.md)
+
+一重细分的彩虹配额阈值从缺边六点团的对数修正阶降至完整六点团的线性阶
+
+Write S(F) for the graph obtained by subdividing each edge once with a distinct new vertex. For S(K5) and S(K6 minus one edge) the threshold has order (k^4/ln k)^(1/3), whereas for S(K6) it has order k. For a fixed finite loopless multigraph F, the absence of a vertex partition into an induced 2-degenerate graph and an induced forest suffices for S(F) to have threshold of order k. The report separates the formalized clique results from extensions that use written arguments.
+
+The threshold is the least nonnegative integer N such that for every n ≥ N every labelled nonnegative integer k-vector summing to n choose two can be realized as exact edge-colour counts on the complete graph of order n while avoiding a non-induced copy with all its edges pairwise different in colour, including across components.
+
+Research software and technical report. The verification notes specify the scope of formal proofs, finite checks and written arguments. AI systems assisted with research, drafting and review. This record makes no claim of priority or human peer review.
+
+[Report and source](CliqueBoundary/README.md) · [Previous snapshot](https://github.com/QingCaiA/rainbow-matching-cuts/tree/86b5c303d2b05559e2d15530eeb55a2fd7d2bd82)
+
+---
+
 # Rainbow one-subdivisions and decycling matchings
 
 [中文概要](README.zh-CN.md) · [Paper and proofs in Chinese](PAPER.md) · [Proof map](CLAIMS.md) · [Prior art](PRIORITY.md) · [Verification](verification/check.txt)

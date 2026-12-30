@@ -1,0 +1,159 @@
+{
+  "modules": 107,
+  "physical": 1760,
+  "distinct": 1758,
+  "theorem_declarations": 1336,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "external_modules": 3060,
+  "root": "Rainbow.Pent.numbered",
+  "closure": 799,
+  "examples": {
+    "Rainbow.Pent.finite_estimate": [
+      "Rainbow.Pent.numbered",
+      "Rainbow.Pent.exact_order",
+      "Rainbow.Pent.finite_estimate"
+    ],
+    "Rainbow.Pent.medium": [
+      "Rainbow.Pent.numbered",
+      "Rainbow.Pent.exact_order",
+      "Rainbow.Pent.finite_estimate",
+      "Rainbow.Pent.cluster",
+      "Rainbow.Pent.medium"
+    ],
+    "Rainbow.Pent.leaf_cycle": [
+      "Rainbow.Pent.numbered",
+      "Rainbow.Pent.exact_order",
+      "Rainbow.Pent.finite_estimate",
+      "Rainbow.Pent.cluster",
+      "Rainbow.Pent.medium",
+      "Rainbow.Pent.medium_pool",
+      "Rainbow.Pent.route_switch",
+      "Rainbow.Pent.from_columns",
+      "Rainbow.Pent.leaf_cycle"
+    ],
+    "Rainbow.Pent.band_bound": [
+      "Rainbow.Pent.numbered",
+      "Rainbow.Pent.exact_order",
+      "Rainbow.Pent.finite_estimate",
+      "Rainbow.Pent.HubData.combined",
+      "Rainbow.Pent.all_bands",
+      "Rainbow.Pent.band_bound"
+    ],
+    "Rainbow.Pent.all_bands": [
+      "Rainbow.Pent.numbered",
+      "Rainbow.Pent.exact_order",
+      "Rainbow.Pent.finite_estimate",
+      "Rainbow.Pent.HubData.combined",
+      "Rainbow.Pent.all_bands"
+    ],
+    "Rainbow.Pent.double_diag": [
+      "Rainbow.Pent.numbered",
+      "Rainbow.Pent.exact_order",
+      "Rainbow.Pent.finite_estimate",
+      "Rainbow.Pent.HubData.combined",
+      "Rainbow.Pent.all_bands",
+      "Rainbow.Pent.band_bound",
+      "Rainbow.Pent.band_half",
+      "Rainbow.Pent.band_end",
+      "Rainbow.Pent.double_diag"
+    ],
+    "Rainbow.Pent.HubData.outside_mass": [
+      "Rainbow.Pent.numbered",
+      "Rainbow.Pent.exact_order",
+      "Rainbow.Pent.finite_estimate",
+      "Rainbow.Pent.HubData.combined",
+      "Rainbow.Pent.HubData.outside_mass"
+    ],
+    "Rainbow.Pent.HubData.two_arms": [
+      "Rainbow.Pent.numbered",
+      "Rainbow.Pent.exact_order",
+      "Rainbow.Pent.finite_estimate",
+      "Rainbow.Pent.HubData.combined",
+      "Rainbow.Pent.HubData.outside_mass",
+      "Rainbow.Pent.HubData.three_spokes",
+      "Rainbow.Pent.HubData.two_arms"
+    ],
+    "Rainbow.Pent.cluster": [
+      "Rainbow.Pent.numbered",
+      "Rainbow.Pent.exact_order",
+      "Rainbow.Pent.finite_estimate",
+      "Rainbow.Pent.cluster"
+    ],
+    "Rainbow.Pent.schedule": [
+      "Rainbow.Pent.numbered",
+      "Rainbow.Pent.exact_order",
+      "Rainbow.Pent.transfer",
+      "Rainbow.Pent.interval",
+      "Rainbow.Pent.one_table",
+      "Rainbow.Pent.schedule"
+    ],
+    "Rainbow.Pent.choose_probe": [
+      "Rainbow.Pent.numbered",
+      "Rainbow.Pent.exact_order",
+      "Rainbow.Pent.transfer",
+      "Rainbow.Pent.interval",
+      "Rainbow.Pent.one_table",
+      "Rainbow.Pent.choose_probe"
+    ],
+    "Rainbow.Pent.probe_cost": [
+      "Rainbow.Pent.numbered",
+      "Rainbow.Pent.exact_order",
+      "Rainbow.Pent.transfer",
+      "Rainbow.Pent.interval",
+      "Rainbow.Pent.one_table",
+      "Rainbow.Pent.probe_cost"
+    ],
+    "Rainbow.Pent.transfer": [
+      "Rainbow.Pent.numbered",
+      "Rainbow.Pent.exact_order",
+      "Rainbow.Pent.transfer"
+    ],
+    "Rainbow.Pent.upper": [
+      "Rainbow.Pent.numbered",
+      "Rainbow.Pent.exact_order",
+      "Rainbow.Pent.transfer",
+      "Rainbow.Pent.upper"
+    ],
+    "Rainbow.Crown.log_upper": [
+      "Rainbow.Pent.numbered",
+      "Rainbow.Pent.exact_order",
+      "Rainbow.Pent.transfer",
+      "Rainbow.Pent.upper",
+      "Rainbow.Crown.log_upper"
+    ],
+    "Rainbow.Routes.Port.obtain_pool": [
+      "Rainbow.Pent.numbered",
+      "Rainbow.Pent.exact_order",
+      "Rainbow.Pent.finite_estimate",
+      "Rainbow.Pent.cluster",
+      "Rainbow.Pent.medium",
+      "Rainbow.Routes.Port.obtain_pool"
+    ],
+    "Rainbow.Graph.Universal": [
+      "Rainbow.Pent.numbered",
+      "Rainbow.Graph.Universal"
+    ],
+    "Rainbow.Graph.Copy": [
+      "Rainbow.Pent.numbered",
+      "Rainbow.Graph.Copy"
+    ],
+    "Rainbow.Matches": [
+      "Rainbow.Pent.numbered",
+      "Rainbow.Matches"
+    ],
+    "Rainbow.any_budget": [
+      "Rainbow.Pent.numbered",
+      "Rainbow.Pent.exact_order",
+      "Rainbow.Pent.transfer",
+      "Rainbow.Pent.interval",
+      "Rainbow.Pent.one_table",
+      "Rainbow.Pent.schedule",
+      "Rainbow.Pent.give",
+      "Rainbow.any_budget"
+    ]
+  }
+}
