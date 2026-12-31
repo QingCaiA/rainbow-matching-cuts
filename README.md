@@ -1,3 +1,17 @@
+# Rainbow thresholds for one-subdivisions
+
+[中文](README.zh-CN.md)
+
+Write S(F) for the graph obtained by subdividing every edge of F once with a distinct new vertex. The results concern exact colour counts on the host complete graph.
+
+| Study | Result and scope |
+| --- | --- |
+| [Clique boundary](CliqueBoundary/README.md) | S(K₅) and S(K₆ − e) have order $(k^4/\ln k)^{1/3}$, whereas S(K₆) has linear order. The report distinguishes Lean proofs from written extensions. |
+| [Decycling matchings](#base-results) | Structural tests for the graph classes covered by the original results. The classification does not cover arbitrary base graphs. |
+
+<details>
+<summary>Study notes, verification scope and version history</summary>
+
 ## [A change of order between the one-subdivisions of K6 minus an edge and K6](CliqueBoundary/README.md)
 
 一重细分的彩虹配额阈值从缺边六点团的对数修正阶降至完整六点团的线性阶
@@ -10,9 +24,11 @@ Research software and technical report. The verification notes specify the scope
 
 [Report and source](CliqueBoundary/README.md) · [Previous snapshot](https://github.com/QingCaiA/rainbow-matching-cuts/tree/86b5c303d2b05559e2d15530eeb55a2fd7d2bd82)
 
----
+</details>
 
-# Rainbow one-subdivisions and decycling matchings
+## Base results
+
+**Rainbow one-subdivisions and decycling matchings**
 
 [中文概要](README.zh-CN.md) · [Paper and proofs in Chinese](PAPER.md) · [Proof map](CLAIMS.md) · [Prior art](PRIORITY.md) · [Verification](verification/check.txt)
 
