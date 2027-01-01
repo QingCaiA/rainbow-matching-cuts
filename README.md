@@ -1,4 +1,19 @@
-# [Rainbow forcing after edge deletions for the one-subdivision of K6 minus an edge](RobustSubdivision/README.md)
+# Rainbow thresholds for one-subdivisions
+
+[中文](README.zh-CN.md)
+
+Write S(F) for the graph obtained by subdividing every edge of F once with a distinct new vertex. With exact edge-colour counts on a complete host, any fixed positive number of disjoint copies of S(K₆ − e) has the same threshold order as a single copy. All target edges must have distinct colours, including across copies.
+
+| Study | Result and scope |
+| --- | --- |
+| [Clique boundary](CliqueBoundary/README.md) | S(K₅) and S(K₆ − e) have order $(k^4/\ln k)^{1/3}$, whereas S(K₆) has linear order. The report distinguishes Lean proofs from written extensions. |
+| [Edge deletions and disjoint copies](RobustSubdivision/README.md) | For S(K₆ − e), the order for any fixed positive number of copies is $(k^4/\ln k)^{1/3}$. In a host range depending on the deletion budget, one quota vector per order forces a copy in every realization even after the allowed edges are removed. |
+| [Decycling matchings](#base-results) | Structural tests for the graph classes covered by the original results. The classification does not cover arbitrary base graphs. |
+
+<details>
+<summary>Study notes, verification scope and version history</summary>
+
+## [Rainbow forcing after edge deletions for the one-subdivision of K6 minus an edge](RobustSubdivision/README.md)
 
 对缺一边六点团的一重细分，证明抗删边强迫与固定多份不交并的精确阈值阶。
 
@@ -7,22 +22,6 @@ A single exact colour distribution forces a rainbow copy even after an adversary
 Research software and technical report. AI systems assisted with research, drafting and review. No claim of priority or human peer review is made.
 
 [Report, source and verification](RobustSubdivision/README.md) · [Previous revision](https://github.com/QingCaiA/rainbow-matching-cuts/tree/298dac5a6ea5a96634264af4d0c39bb45d24ada2)
-
----
-
-# Rainbow thresholds for one-subdivisions
-
-[中文](README.zh-CN.md)
-
-Write S(F) for the graph obtained by subdividing every edge of F once with a distinct new vertex. The results concern exact colour counts on the host complete graph.
-
-| Study | Result and scope |
-| --- | --- |
-| [Clique boundary](CliqueBoundary/README.md) | S(K₅) and S(K₆ − e) have order $(k^4/\ln k)^{1/3}$, whereas S(K₆) has linear order. The report distinguishes Lean proofs from written extensions. |
-| [Decycling matchings](#base-results) | Structural tests for the graph classes covered by the original results. The classification does not cover arbitrary base graphs. |
-
-<details>
-<summary>Study notes, verification scope and version history</summary>
 
 ## [A change of order between the one-subdivisions of K6 minus an edge and K6](CliqueBoundary/README.md)
 
