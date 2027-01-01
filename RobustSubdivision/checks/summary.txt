@@ -1,0 +1,4 @@
+AXIOM propext
+AXIOM Quot.sound
+AXIOM Classical.choice
+PASS modules=6 physical=2692 unique=2692 thms=2106 base=3060

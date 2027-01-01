@@ -1,0 +1,30 @@
+[
+  {
+    "exponent": 40960,
+    "log2_q": 13648,
+    "N_bits": 43188,
+    "probes": 3970,
+    "selected_intervals": 0,
+    "indices": [
+      null,
+      null
+    ],
+    "empty_t_window": true,
+    "tested_all_possible_t_ranges": true,
+    "table": "5b922785c8e4325ffb8ce25e121936bb90c18195faebea1b534be4d3390e6b42"
+  },
+  {
+    "exponent": 73728,
+    "log2_q": 24570,
+    "N_bits": 86878,
+    "probes": 9431,
+    "selected_intervals": 425,
+    "indices": [
+      3,
+      427
+    ],
+    "empty_t_window": false,
+    "tested_all_possible_t_ranges": true,
+    "table": "b0438e9db27d1a846b80b041da4fbab72fb2fcec77deb8685ac6913d1957829a"
+  }
+]

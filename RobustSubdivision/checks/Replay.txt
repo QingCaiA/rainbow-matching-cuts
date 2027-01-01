@@ -1,0 +1,8 @@
+Rainbow.Foundation  1386 declarations
+Rainbow.BookSupply  851 declarations
+Rainbow.Placements  238 declarations
+Rainbow.ErasedMass  176 declarations
+Rainbow.Schedules  15 declarations
+Rainbow  26 declarations
+2692 entries, 0 identical repeats
+PASS kernel replay, 6 modules, 2692 declarations, 2106 theorem declarations

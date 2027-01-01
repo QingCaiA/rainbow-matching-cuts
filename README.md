@@ -1,3 +1,15 @@
+# [Rainbow forcing after edge deletions for the one-subdivision of K6 minus an edge](RobustSubdivision/README.md)
+
+对缺一边六点团的一重细分，证明抗删边强迫与固定多份不交并的精确阈值阶。
+
+A single exact colour distribution forces a rainbow copy even after an adversary removes any fixed multiple of the mean colour-class size, on a range of host orders depending on that multiple. The threshold for any fixed number of disjoint copies remains of order (k^4/log k)^(1/3). A two-scale estimate covers unions with books in the stated range.
+
+Research software and technical report. AI systems assisted with research, drafting and review. No claim of priority or human peer review is made.
+
+[Report, source and verification](RobustSubdivision/README.md) · [Previous revision](https://github.com/QingCaiA/rainbow-matching-cuts/tree/298dac5a6ea5a96634264af4d0c39bb45d24ada2)
+
+---
+
 # Rainbow thresholds for one-subdivisions
 
 [中文](README.zh-CN.md)
