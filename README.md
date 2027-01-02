@@ -1,5 +1,14 @@
 # Rainbow thresholds for one-subdivisions
 
+**[Lean supplement · Rainbow subdivisions: Lean proofs of mixed exclusions and a suffix colouring criterion](ExtensionProofs/README.md)**
+
+缺边六点团一重细分的联合删禁与保留首份扩张。另证后缀染色的分割判据及最小宿主阶。
+
+The one-subdivision of K6 minus one edge admits simultaneous vertex and colour exclusions under an explicit budget. A separate result extends a prescribed embedding at a suitable order. The suffix colouring criterion for loopless multigraphs is verified in both directions with minimum host size.
+
+Lean supplement. AI systems assisted the research and verification. No claim of human peer review or priority is made.
+
+
 [中文](README.zh-CN.md)
 
 Write S(F) for the graph obtained by subdividing every edge of F once with a distinct new vertex. With exact edge-colour counts on a complete host, any fixed positive number of disjoint copies of S(K₆ − e) has the same threshold order as a single copy. All target edges must have distinct colours, including across copies.
